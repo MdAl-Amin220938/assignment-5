@@ -28,7 +28,7 @@
             
             {
                 id: 4,
-                icon: "🚓",
+                icon: "🚑",
                 name: "Ambulance Service",
                 nameEn: "Ambulance",
                 number: "1994-999999",
@@ -44,7 +44,7 @@
             },
             {
                 id: 6,
-                icon: "🐾",
+                icon: "🚑",
                 name: "Anti-Corruption Helpline",
                 nameEn: "Anti-Corruption ",
                 number: "106",
@@ -52,7 +52,7 @@
             },
             {
                 id: 7,
-                icon: "🐾",
+                icon: "🚑",
                 name: "Electricity Helpline",
                 nameEn: "Electricity Outage ",
                 number: "16216",
@@ -60,7 +60,7 @@
             },
             {
                 id: 8,
-                icon: "🐾",
+                icon: "🚑",
                 name: "Brac Helpline",
                 nameEn: "Brac ",
                 number: "16445",
@@ -68,7 +68,7 @@
             },
             {
                 id: 9,
-                icon: "🐾",
+                icon: "🚑",
                 name: "Bangladesh Railway Helpline ",
                 nameEn: "Bangladesh Railway ",
                 number: "163",
