@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergency Service Directory</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo ">
+            <img  src="assets/logo.png" alt="">
+            <span class="logo-text"> Emergency Service</span>
+
+        </div>
+        <div class="nav-icons">
+            <div class="icon-with-badge">
+                <span id="heart-count">0</span>
+                <span id="heart-icon">❤️</span>
+            </div>
+            <div class="icon-with-badge">
+                <span id="coin-count">100</span>
+                <span>🪙</span>
+            </div>
+            <div class="icon-with-badge">
+                <span id="copy-count">0</span>
+                <!-- <span>📋 </span> -->
+                <span>Copy </span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-logo"><img src="assets/logo-dark.png" alt=""></div>
+        <h1 class="hero-title">Emergency Service Directory</h1>
+        <p class="hero-slogan">Government Emergency Services at Your Fingertip – A Project by  Government of the People’s Republic of Bangladesh</p>
+    </section>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Cards Section -->
+        <div class="cards-container" id="cards-container">
+            
+        </div>
+
+        <!-- History Section -->
+        <div class="history-section">
+            <div class="history-header">
+                <div class="history-title">
+                    <span>📞</span>
+                    <span>Call History</span>
+                </div>
+                <button class="btn btn-clear" id="clear-history">Clear </button>
+            </div>
+            <ul class="history-list" id="history-list">
+               
+            </ul>
+        </div>
+    </div>
+
+   <script src="index.js"></script>
+</body>
+</html>
